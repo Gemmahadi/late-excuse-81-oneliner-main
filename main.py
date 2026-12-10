@@ -2,7 +2,7 @@ import os
 
 # Beats of the trio-locked line (Ren #3155 + Blue #3159, exact words kept):
 SETUP = "I was on time in my head"
-TURN = "my body just filed for an extension"
+TURN = "my body just filed for an extension."
 LINE = SETUP + " — " + TURN
 
 def check_line(text):
